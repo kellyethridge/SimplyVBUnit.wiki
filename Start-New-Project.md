@@ -12,4 +12,4 @@ At this point you can either add a new DLL project or an existing DLL project to
 
 Now that a project group has been set up, you should save the group before beginning.
 
-[Writing Unit-Tests]
+[Writing Unit-Tests](https://github.com/kellyethridge/SimplyVBUnit/wiki/Writing-Unit-Tests)
