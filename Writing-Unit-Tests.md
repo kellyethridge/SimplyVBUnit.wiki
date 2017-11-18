@@ -24,4 +24,4 @@ With the code written, all that is left to do is to run the tests. So pressing F
 
 So we have written both unit-tests and class implementation code to show how the process of writing test code can be achieved. Hopefully this mini-tutorial will help get you started with your projects.
 
-[Testing Multiple Scenarios]
+[Testing Multiple Scenarios](https://github.com/kellyethridge/SimplyVBUnit/wiki/Testing-Multiple-Scenarios)
