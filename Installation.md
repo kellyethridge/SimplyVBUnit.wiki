@@ -6,4 +6,6 @@ SimplyVBUnit contains two binary files that will be registered. There is SimplyV
 
 The example projects expect the binaries to be installed. If only the source is installed, then the example projects will need have their references updated.
 
-Once the installation is complete, VB6 unit-testing can be done. [Start New Project](https://github.com/kellyethridge/SimplyVBUnit/wiki/Start-New-Project)
+Once the installation is complete, VB6 unit-testing can be done. 
+
+[Start New Project](https://github.com/kellyethridge/SimplyVBUnit/wiki/Start-New-Project)
