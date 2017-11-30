@@ -1,3 +1,5 @@
+[Download the latest release](https://github.com/kellyethridge/SimplyVBUnit/releases)
+
 Sometimes you want to test a method using many values. You could create explicit unit-tests for each scenario you wish to test, but with SimplyVBUnit multiple test scenarios can easily be created by implementing the <b>ITestCaseSource</b> interface on a test class.
 
 By implementing this interface, you are given the ability to define multiple scenarios for unit-tests that accept parameters in their method signature.
