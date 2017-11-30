@@ -1,3 +1,5 @@
+[Download the latest release](https://github.com/kellyethridge/SimplyVBUnit/releases)
+
 Starting with version 4.0 the installer includes all binaries and source files. The installer allows to select the components you wish to install. This provides a much easier method for creating an installation package. Also all the source code and related items are fully available in the SVN repository.
 
 ![Installation](https://github.com/kellyethridge/gh_images/blob/master/simplyvbunit/install_components.png)
