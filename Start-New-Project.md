@@ -1,3 +1,5 @@
+[Download the latest release](https://github.com/kellyethridge/SimplyVBUnit/releases)
+
 After installing the project templates, VB6 will have a SimplyVBUnit project available. A new unit-testing project can be started using the new project.
 
 ![Select New Project](https://github.com/kellyethridge/gh_images/blob/master/simplyvbunit/select_new_project.png)
