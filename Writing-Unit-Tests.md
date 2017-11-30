@@ -1,3 +1,5 @@
+[Download the latest release](https://github.com/kellyethridge/SimplyVBUnit/releases)
+
 Once you have your project group set up, you can begin writing unit-tests for classes in your dll. To begin, you add a new unit-test class to your unit-test project.
 
 ![Add Test Class](https://github.com/kellyethridge/gh_images/blob/master/simplyvbunit/add_test_class.png)
